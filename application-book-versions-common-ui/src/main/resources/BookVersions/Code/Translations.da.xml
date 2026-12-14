@@ -359,7 +359,7 @@ BookVersions.Code.PublicationProgress.title=Udgivelsens forløb
 BookVersions.Code.PublicationProgress.back=Tilbage
 BookVersions.Code.PublicationProgress.goToPublished=Gå til målområdet
 BookVersions.Code.PublicationActionHandler.error.jobCreation=Udgivelsesjobbet kunne ikke oprettes
-BookVersions.Code.PublicationActionHandler.error.permission=Adgang nægtet
+BookVersions.Code.PublicationActionHandler.error.permission=Rettighed nægtet
 
 # Set status progress
 BookVersions.Code.BookOverview.statusMissing=Angiv en statusværdi, der skal sættes på siderne
